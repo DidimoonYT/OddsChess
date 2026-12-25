@@ -6,6 +6,8 @@
 
 > В этом репозитории нет исходного кода: только описание, скриншоты и готовые сборки в разделе [Releases](https://github.com/DidimoonYT/OddsChess/releases/latest).
 
+**Сайт игры:** [didimoonyt.github.io/OddsChess](https://didimoonyt.github.io/OddsChess/) — описание, скриншоты ПК и Android, ссылки на скачивание.
+
 ## Скачать
 
 Последняя версия: **[Releases →](https://github.com/DidimoonYT/OddsChess/releases/latest)**
