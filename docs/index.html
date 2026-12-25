@@ -56,11 +56,16 @@
   <div class="wrap">
     <h2>Скачать</h2>
     <p class="sub">Готовые сборки — бесплатно, без регистрации. Исходный код не публикуется.</p>
+    <div class="dl-total" id="dlTotal" hidden>
+      <span class="dot"></span>
+      Уже скачали <b id="dlTotalValue">0</b> <span>раз</span>
+    </div>
     <div class="dl-grid">
       <article class="dl-card">
         <div class="dl-badge">Windows</div>
         <h3>Windows 10/11 (x64)</h3>
         <p class="file">Fora-Setup.exe · ≈ 330 МБ</p>
+        <p class="count" id="dlWin" hidden></p>
         <p>Установщик: ярлык на рабочем столе и в меню «Пуск», удаление через «Установка и удаление программ». Права администратора не нужны.</p>
         <a class="btn primary" href="https://github.com/DidimoonYT/OddsChess/releases/latest/download/Fora-Setup.exe">Скачать установщик</a>
         <p class="hint">Если Windows покажет окно SmartScreen — нажмите «Подробнее» → «Выполнить в любом случае».</p>
@@ -69,6 +74,7 @@
         <div class="dl-badge">Android</div>
         <h3>Android 6.0+</h3>
         <p class="file">Fora-1.1.0-release.apk · ≈ 215 МБ</p>
+        <p class="count" id="dlApk" hidden></p>
         <p>APK для установки вручную. Работает на ARMv7 и ARM64.</p>
         <a class="btn primary" href="https://github.com/DidimoonYT/OddsChess/releases/download/v1.1.0/Fora-1.1.0-release.apk">Скачать APK</a>
         <p class="hint">При установке разрешите установку из этого источника, если система спросит.</p>

@@ -169,6 +169,23 @@ p { margin: 0 0 12px; }
 .sub { color: var(--muted); font-size: 17px; max-width: 680px; margin-bottom: 30px; }
 
 /* ---------- download ---------- */
+.dl-total {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: -12px 0 24px;
+  padding: 8px 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.dl-total b { color: var(--text); }
+.dl-total .dot { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; }
+.dl-total[hidden] { display: none; }
+.count { color: var(--gold); font-size: 13px; margin: -8px 0 14px; }
+.count[hidden] { display: none; }
 .dl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 .dl-card {
   background: var(--card);

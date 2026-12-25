@@ -43,4 +43,31 @@
       });
     });
   }
+
+  // Счётчик скачиваний из GitHub Releases (как на сайте WIFI-audio)
+  var api = 'https://api.github.com/repos/DidimoonYT/OddsChess/releases';
+  var fmt = function (n) { return new Intl.NumberFormat('ru-RU').format(n); };
+  function showCount(el, text) {
+    if (!el) return;
+    el.textContent = text;
+    el.hidden = false;
+  }
+  fetch(api, { headers: { Accept: 'application/vnd.github+json' } })
+    .then(function (res) { return res.ok ? res.json() : Promise.reject(new Error('api')); })
+    .then(function (releases) {
+      var assets = releases.flatMap(function (r) { return r.assets || []; });
+      var sum = function (ext) {
+        return assets
+          .filter(function (a) { return a.name.toLowerCase().endsWith(ext); })
+          .reduce(function (total, a) { return total + (a.download_count || 0); }, 0);
+      };
+      var win = sum('.exe');
+      var apk = sum('.apk');
+      showCount(document.getElementById('dlTotalValue'), fmt(win + apk));
+      var totalEl = document.getElementById('dlTotal');
+      if (totalEl) totalEl.hidden = false;
+      showCount(document.getElementById('dlWin'), 'Скачано ' + fmt(win) + ' раз');
+      showCount(document.getElementById('dlApk'), 'Скачано ' + fmt(apk) + ' раз');
+    })
+    .catch(function () {});
 })();

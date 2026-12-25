@@ -1,5 +1,8 @@
 # Шахматы с форой ферзя против нейросети Leela (alpha zero)
 
+[![Latest Release](https://img.shields.io/github/v/release/DidimoonYT/OddsChess?label=Release&style=for-the-badge&color=2ea44f)](https://github.com/DidimoonYT/OddsChess/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/DidimoonYT/OddsChess/total?style=for-the-badge&logo=github&color=0078d4)](https://github.com/DidimoonYT/OddsChess/releases)
+
 Бесплатная игра в шахматы с форой для Windows и Android. У вас полный набор фигур, а у бота-нейросети **LeelaQueenOdds** (Leela Chess Zero) нет ферзя — или нет ферзя с конём / ферзя с ладьёй.
 
 ![Главный экран](screenshots/01_home.jpg)
